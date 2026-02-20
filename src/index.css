@@ -1,0 +1,60 @@
+html,body{
+    margin: 0px;
+    font-family: Inter,sans-serif;
+}
+header {
+  background-color: #1a2a40; /* deep navy */
+  color: #fff;               /* white text for contrast */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 55px;
+}
+
+header > img{
+    width: 45px;
+    margin-right: 7px;
+    border-radius: 100%;
+}
+header >h1{
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+
+.journal{
+    display: flex;
+    margin: 20px;
+}
+
+.main-img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.marker{
+    width:10px;
+}
+.main-img-container{
+    width: 125px;
+    height: 170px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.date{
+    font-weight: 800;
+}
+.text{
+    font-weight: 400;
+    white-space: pre-line;
+}
+.container{
+    margin-left: 25px;
+}
+.country{
+    margin-left: 5px;
+}
+a{
+    margin-left: 5px;
+}
